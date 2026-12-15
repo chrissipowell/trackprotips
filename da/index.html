@@ -43,7 +43,7 @@ const tips = [{"label": "Live Lab · Excel", "body": "Before building a PivotTab
 const panel=document.querySelector('.canvas'), text=document.querySelector('.tip-text');
 const label=document.querySelector('#topic'), body=document.querySelector('#body');
 const toggle=document.querySelector('#play-toggle'), reduced=matchMedia('(prefers-reduced-motion: reduce)');
-const interval=8000;
+const interval=10000;
 let i=Math.floor(Date.now()/86400000)%tips.length,timer=0,paused=false,fade=null;
 function schedule(){
  clearTimeout(timer);
